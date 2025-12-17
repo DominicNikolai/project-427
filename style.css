@@ -44,11 +44,9 @@ span {
   height: 100%;
   background-color: #4246ce;
   color: #0D0D0D;
-  
   clip-path: polygon(0 50%, 100% 50%, 100% 50%, 0 50%);
   transform-origin: center;
   transition: all cubic-bezier(.1,.5,.5,1) 0.4s;
-  
   display: flex;
   flex-direction: column;
   justify-content: center;
